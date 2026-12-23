@@ -1,16 +1,28 @@
-## Hi there 👋
+<p align="center"><img src="./profile-banner.svg" alt="Developer Portfolio — Python and Web Development" width="100%"></p>
 
-<!--
-**bhavikatalekar187-cmd/bhavikatalekar187-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi, I'm Bhavika 👋</h1>
+<p align="center">Learning Python and web development through hands-on projects.</p>
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Exploring Python, HTML and CSS.
+- 🛠️ Building small web projects and improving them step by step.
+- 📚 Interested in turning ideas into useful, easy-to-use applications.
+
+## Learning focus
+
+| Area | Focus |
+| --- | --- |
+| 🐍 Python | Programming fundamentals and practical projects |
+| 🌐 Web development | HTML, CSS and interactive websites |
+| 🧰 Tools | Git, GitHub and VS Code |
+
+## Project journey
+
+I'm working on learning projects and will share selected public repositories here as they are ready.
+
+## Connect
+
+Find my public work on [GitHub](https://github.com/bhavikatalekar187-cmd).
+
+<p align="center"><sub>Thanks for visiting my profile ✨</sub></p>
